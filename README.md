@@ -22,10 +22,10 @@ I'm an engineering student at **ESSAI (University of Carthage)**, working at the
 `Python` `FastAPI` `ChromaDB` `BM25` `RRF` `FlashRank` `Groq` · [Repository](https://github.com/SiwarBenyounes)
 
 **🚦 Road Accident Severity Prediction** — Classification models on the BAAC dataset, with EDA, feature engineering and model comparison.
-`Python` `Pandas` `Scikit-learn` `XGBoost` `LightGBM` · [Repository]([https://github.com/SiwarBenyounes](https://github.com/SiwarBenyounes/road_accident_severity))
+`Python` `Pandas` `Scikit-learn` `XGBoost` `LightGBM` · [Repository](https://github.com/SiwarBenyounes/road_accident_severity)
 
 **🛡️ Insurance Claim Prediction** — Predictive modeling on historical insurance data, from EDA to performance evaluation.
-`Python` `Pandas` `Scikit-learn` `XGBoost` · [Repository]([https://github.com/SiwarBenyounes](https://github.com/SiwarBenyounes/Insurance-Claims-Prediction))
+`Python` `Pandas` `Scikit-learn` `XGBoost` · [Repository](https://github.com/SiwarBenyounes/Insurance-Claims-Prediction)
 
 ---
 
