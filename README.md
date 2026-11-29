@@ -13,7 +13,7 @@ I'm an engineering student at **ESSAI (University of Carthage)**, working at the
 ## 🚀 Featured Projects
 
 **🤖 Autonomous Analyst** — AI-powered analyst for data exploration through an application connected to a database.
-`Python` `FastAPI` `Streamlit` `PostgreSQL` `Docker` `Groq` · [Repository](https://github.com/SiwarBenyounes)
+`Python` `FastAPI` `Streamlit` `PostgreSQL` `Docker` `Groq` · [Repository](https://github.com/SiwarBenyounes/multi-agent-data-analyst)
 
 **📚 Scientific Paper RAG Assistant** — Ask questions about scientific papers and get answers grounded in the document, with source citations.
 - Hybrid retrieval: vector search + BM25, merged with Reciprocal Rank Fusion
